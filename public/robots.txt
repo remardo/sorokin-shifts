@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shifts.sorokintech.ru/sitemap.xml

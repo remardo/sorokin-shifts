@@ -1,0 +1,72 @@
+{
+  "U1 eyebrow": {
+    "count": 0,
+    "examples": []
+  },
+  "U2 decorative numbering": {
+    "count": 2,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\shifts\\src\\schedule.js:6",
+      "C:\\Users\\remardo\\webprojects\\shifts\\src\\schedule.js:15"
+    ]
+  },
+  "U6 status string": {
+    "count": 0,
+    "examples": []
+  },
+  "U9 badge word": {
+    "count": 0,
+    "examples": []
+  },
+  "U10 status dot": {
+    "count": 0,
+    "examples": []
+  },
+  "U11 emoji": {
+    "count": 0,
+    "examples": []
+  },
+  "U11 icon tile": {
+    "count": 0,
+    "examples": []
+  },
+  "U12 chart-type title": {
+    "count": 0,
+    "examples": []
+  },
+  "U13 reading instructions": {
+    "count": 0,
+    "examples": []
+  },
+  "U15 chart scaffolding": {
+    "count": 0,
+    "examples": []
+  },
+  "U16 legend": {
+    "count": 0,
+    "examples": []
+  },
+  "unslop 13 em dash": {
+    "count": 1,
+    "examples": [
+      "C:\\Users\\remardo\\webprojects\\shifts\\src\\main.js:62"
+    ]
+  },
+  "U17 gradient or glow": {
+    "count": 0,
+    "examples": []
+  },
+  "U18 off-scale spacing": {
+    "count": 0,
+    "examples": []
+  },
+  "U19 extra-heavy weight": {
+    "count": 0,
+    "examples": []
+  },
+  "U20 motion": {
+    "count": 0,
+    "examples": []
+  },
+  "total": 3
+}
