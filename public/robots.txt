@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /r/
 Sitemap: https://shifts.sorokintech.ru/sitemap.xml
